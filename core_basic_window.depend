@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1787692069 source:c:\users\pc\desktop\r\main\myproj\raylib-master\raylib-master\projects\codeblocks\pong.cpp
+	<raylib.h>
+	<raymath.h>
+	<string>
+
+1787571287 c:\users\pc\desktop\r\main\myproj\raylib-master\raylib-master\src\raylib.h
+	<stdarg.h>
+	<stdbool.h>
+
+1787571287 c:\users\pc\desktop\r\main\myproj\raylib-master\raylib-master\src\raymath.h
+	<math.h>
+	<nmmintrin.h>
+	<smmintrin.h>
+	<tmmintrin.h>
+	<pmmintrin.h>
+	<emmintrin.h>
+	<xmmintrin.h>
+
